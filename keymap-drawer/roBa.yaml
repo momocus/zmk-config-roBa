@@ -72,7 +72,7 @@ layers:
   - C
   - V
   - {t: B, h: bluetooth}
-  - {t: terraria, h: toggle}
+  - ''
   - /
   - N
   - M
@@ -248,7 +248,7 @@ layers:
   - C
   - V
   - B
-  - {t: default_layer_win, h: toggle}
+  - ''
   - /
   - N
   - M
